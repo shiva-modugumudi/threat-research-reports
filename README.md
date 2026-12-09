@@ -20,6 +20,10 @@ This repository explores how cyberattacks unfold, how adversary techniques evolv
 4. Avoid publishing sensitive personal data or unverified attribution claims.
 5. Focus on practical defensive learning rather than sensationalism.
 
+## Published reports
+
+- [Lazarus Group — From Bank Heists to AI-Assisted Cyber Operations](reports/lazarus-group.md) — Threat actor profile, historical campaigns, AI-assisted tradecraft, MITRE ATT&CK and Elastic SOC hunting.
+
 ## Upcoming reports
 
 Case studies and research articles will be added progressively. Each report will be structured so that both curious readers and security practitioners can follow the story and investigate the underlying techniques.
